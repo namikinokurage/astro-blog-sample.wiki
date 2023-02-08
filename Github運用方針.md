@@ -17,4 +17,7 @@
 | hotfix/issue_#{issue番号}  | 公開中機能のバグ修正用ブランチ | main   | release  | 
 
 ## 参考サイト
+[Issue駆動開発とは](https://gist.github.com/Enchan1207/0ea2c7a7d6a3c16aea5683435d1972f8)
 [GitHub Issueを用いた開発手順](https://zenn.dev/ogakuzuko/articles/2250f7c7331106)
+[【Git】ブランチの命名規則を調べてたらIssueドリブン開発という存在を知った](https://qiita.com/c6tower/items/fe2aa4ecb78bef69928f)
+[GitHubがデフォルトで用意しているIssueラベルの意味](https://qiita.com/maeda_t/items/4344bdeabcc6a18a34cc)
